@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At angle zero all correlations are one and the excess vanishes. At pi over two the adjacent correlations vanish and the outer one is minus one, so the value is one and the excess is zero. At pi the value is minus three. All follow from the same formulas without exception.",
+      "clause": "equalRotationPairProbabilities",
+      "conclusion": "Each adjacent table entry is one quarter of one plus the sign product times the cosine, the outer entries use the cosine of twice the angle, the correlations are the cosine, the cosine and the cosine of twice the angle, and the value minus one is twice the cosine times one minus the cosine, the alpha of Equation 23.",
+      "definitions": "Pair probabilities are a first-outcome probability times a Born transition probability in the Bloch model, with the unperformed measurement omitted, as in Section V A. Correlations are sign-weighted sums over the four outcomes, and the Leggett-Garg value is the two adjacent correlations minus the outer one, as in Equation 2.",
+      "dependencies": "Only Mathlib finite Boolean sums, real cosine and sine with the double-angle and Pythagorean identities, and three-by-three real matrices. The file elaborates with Lean 4.35.0 and Mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679 without messages, and my proof of the target uses only these identities.",
+      "hypotheses": "The only hypotheses are the model choices of Section V A: zero initial Bloch vector, both evolutions rotations about y through the same angle, ideal z measurements at the first two times and an ideal z readout at the third, encoded as the pulled-back readout vector with zero bias and unit visibility.",
+      "nonvacuity": "The statement is a list of identities without hypotheses, so it cannot hold vacuously. At pi over three the excess is one half, the maximal violation, and at two pi over three it is minus three halves, so the value takes both signs relative to one.",
+      "quantifiers": "Universal over every real angle and, inside, over both binary outcomes of each of the three measurement pairs. The source states the formulas for every value of the evolution parameter, with the angle equal to the frequency times the interval, so the quantification is the same.",
+      "scope_and_credit": "The clause covers the pair formula of Section V A and the correlation paragraph of Section V B. It credits Carli, Melegari and Solinas, the model to Nath, Saha, Home and Sinha, and the overlapping CSD Lean4 correlation and value theorems, which I read at the pinned commit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fe10204548bfea46cd6a7c38b81eebb45977a333265cf6b2186e1f2cb2e094e8",
+  "repository": "lean4human/L4H-20261222-015149-028E-EqualRotationPairProbabilities",
+  "reviewer_operation": "site-review-B4lUpac3EGeK9QSI6xRhgssUthMvD9jKU4hv0ansfS0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The source passage is the pair probability formula at the end of Section V A, with the remark that the maximally mixed state is invariant, and the correlation sentence of Section V B giving the two adjacent correlations, the outer correlation and the Leggett-Garg value, whose excess over one is the alpha of Equation 23. The clause states all three pair tables, all three correlations, the value and its excess, and adds the pairwise NSIT conditions on which the two-time comparison relies, so the whole passage is covered.",
+  "source_digest": "9c229094ec60284ff126c7d602d0838c3896406d70d59a8b4654a6b1c2e1cd7e",
+  "target_id": "proposition"
+}
