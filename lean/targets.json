@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261222-015149-028E-EqualRotationPairProbabilities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "bbc0a47b1fd63192e4ca97faba55030d5279cc79afa0e47fd048ba8be6d1a71a",
+      "source": {
+        "revision": "096a438afb298cac7fc8f213bfb088bb40e1a0e8",
+        "path": "README.md",
+        "sha256": "9c229094ec60284ff126c7d602d0838c3896406d70d59a8b4654a6b1c2e1cd7e",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Pages 7–8, Section V.A, two-time probability formula and Section V.B, correlation paragraph and Equation (23)",
+        "prior_credit": "Carli, Melegari and Solinas use the equal-rotation model of Nath et al. The pinned CSD Lean4 lgCorr_eq and lg_qm_value independently establish overlapping scalar results. The present proof was written independently by reducing each original model probability and summing binary signs."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real angle $\\theta$, the maximally mixed initial qubit with equal y-axis rotations and projective z measurements satisfies the three pairwise NSIT conditions. Each pair probability is $(1+S_iS_j\\cos((j-i)\\theta))/4$ for the three pairs of measurement times. Their correlations are $\\cos\\theta,\\cos\\theta,\\cos(2\\theta)$ and the displayed LGI equals $2\\cos\\theta-\\cos(2\\theta)$, with raw excess $2\\cos\\theta(1-\\cos\\theta)$.",
+          "title": "Exact two-time probability tables and LGI for the equal-rotation qubit model",
+          "value": "The source gives the three pair probabilities and uses the resulting correlations for the LGI comparison. The complete probability and NSIT calculation in the explicit y-axis model is distinct from the earlier generic Bloch formula and existing scalar x-precession Lean correlation theorem."
+        },
+        "zh": {
+          "statement": "对每个实角度 $\\theta$，最大混合初态经相同 y 轴旋转及 z 投影测量满足三项双时刻 NSIT。三组测量时刻的概率均为 $(1+S_iS_j\\cos((j-i)\\theta))/4$。相关系数依次为 $\\cos\\theta,\\cos\\theta,\\cos(2\\theta)$，所列 LGI 值为 $2\\cos\\theta-\\cos(2\\theta)$，原始超额为 $2\\cos\\theta(1-\\cos\\theta)$。",
+          "title": "等角旋转单量子比特的精确双时刻概率表和 LGI",
+          "value": "逐项核验原文同角旋转模型的精确概率及熵。"
+        }
+      }
+    }
+  }
 }
