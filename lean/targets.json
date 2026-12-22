@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "bbc0a47b1fd63192e4ca97faba55030d5279cc79afa0e47fd048ba8be6d1a71a",
-      "source": {
-        "revision": "096a438afb298cac7fc8f213bfb088bb40e1a0e8",
-        "path": "README.md",
-        "sha256": "9c229094ec60284ff126c7d602d0838c3896406d70d59a8b4654a6b1c2e1cd7e",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Pages 7–8, Section V.A, two-time probability formula and Section V.B, correlation paragraph and Equation (23)",
-        "prior_credit": "Carli, Melegari and Solinas use the equal-rotation model of Nath et al. The pinned CSD Lean4 lgCorr_eq and lg_qm_value independently establish overlapping scalar results. The present proof was written independently by reducing each original model probability and summing binary signs."
-      },
       "reading": {
         "en": {
           "statement": "For every real angle $\\theta$, the maximally mixed initial qubit with equal y-axis rotations and projective z measurements satisfies the three pairwise NSIT conditions. Each pair probability is $(1+S_iS_j\\cos((j-i)\\theta))/4$ for the three pairs of measurement times. Their correlations are $\\cos\\theta,\\cos\\theta,\\cos(2\\theta)$ and the displayed LGI equals $2\\cos\\theta-\\cos(2\\theta)$, with raw excess $2\\cos\\theta(1-\\cos\\theta)$.",
@@ -37,7 +23,45 @@
           "title": "等角旋转单量子比特的精确双时刻概率表和 LGI",
           "value": "逐项核验原文同角旋转模型的精确概率及熵。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Every real theta, including integer multiples of pi and pi over two, with both signs and all three measurement pairs.",
+        "correspondence": {
+          "conclusion": "For every real angle $\\theta$, the maximally mixed initial qubit with equal y-axis rotations and projective z measurements satisfies the three pairwise NSIT conditions. Each pair probability is $(1+S_iS_j\\cos((j-i)\\theta))/4$ for the three pairs of measurement times. Their correlations are $\\cos\\theta,\\cos\\theta,\\cos(2\\theta)$ and the displayed LGI equals $2\\cos\\theta-\\cos(2\\theta)$, with raw excess $2\\cos\\theta(1-\\cos\\theta)$.",
+          "correspondence": "The three model pair tables are individually equated to their exact angle formulas; every ensuing pair-specific NSIT condition and each correlation is stated. The raw LGI excess is distinguished from its nonnegative violation parameter in the next point.",
+          "definitions": "The initial Bloch vector is zero, the first rotation is the real y-axis rotation through theta, and the final effective axis is the pullback of the z axis by the same rotation. The two-time probabilities are evaluated in the appropriate protocol, omitting the unperformed measurement. All outcome signs are binary.",
+          "hypotheses": "The initial Bloch vector is zero, the first rotation is the real y-axis rotation through theta, and the final effective axis is the pullback of the z axis by the same rotation. The two-time probabilities are evaluated in the appropriate protocol, omitting the unperformed measurement. All outcome signs are binary.",
+          "reviewer": "site-review-B4lUpac3EGeK9QSI6xRhgssUthMvD9jKU4hv0ansfS0",
+          "scope": "Pages 7–8, Section V.A, two-time probability formula and Section V.B, correlation paragraph and Equation (23)",
+          "source_statement": "For every real angle $\\theta$, the maximally mixed initial qubit with equal y-axis rotations and projective z measurements satisfies the three pairwise NSIT conditions. Each pair probability is $(1+S_iS_j\\cos((j-i)\\theta))/4$ for the three pairs of measurement times. Their correlations are $\\cos\\theta,\\cos\\theta,\\cos(2\\theta)$ and the displayed LGI equals $2\\cos\\theta-\\cos(2\\theta)$, with raw excess $2\\cos\\theta(1-\\cos\\theta)$."
+        },
+        "dependencies": "Finite Boolean sums and real trigonometric and logarithmic functions from Mathlib. All probability definitions are included in the standalone target.",
+        "domains": "The initial Bloch vector is zero, the first rotation is the real y-axis rotation through theta, and the final effective axis is the pullback of the z axis by the same rotation. The two-time probabilities are evaluated in the appropriate protocol, omitting the unperformed measurement. All outcome signs are binary.",
+        "evidence": {
+          "audit_sha256": "5dba76034ece67435cab259604c400c01440b2b3c625113687da4c8d982efe2c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "fe10204548bfea46cd6a7c38b81eebb45977a333265cf6b2186e1f2cb2e094e8"
+        },
+        "nonvacuity": "At theta zero the adjacent and outer correlations are one. At theta equal pi over two the adjacent correlations vanish while the outer correlation is minus one.",
+        "preparer": "site-publication-096a438afb298cac7fc8f213bfb088bb40e1a0e8",
+        "reviewer": "site-review-B4lUpac3EGeK9QSI6xRhgssUthMvD9jKU4hv0ansfS0",
+        "source_sha256": "9c229094ec60284ff126c7d602d0838c3896406d70d59a8b4654a6b1c2e1cd7e",
+        "target_digest": "bbc0a47b1fd63192e4ca97faba55030d5279cc79afa0e47fd048ba8be6d1a71a"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Pages 7–8, Section V.A, two-time probability formula and Section V.B, correlation paragraph and Equation (23)",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas use the equal-rotation model of Nath et al. The pinned CSD Lean4 lgCorr_eq and lg_qm_value independently establish overlapping scalar results. The present proof was written independently by reducing each original model probability and summing binary signs.",
+        "revision": "096a438afb298cac7fc8f213bfb088bb40e1a0e8",
+        "sha256": "9c229094ec60284ff126c7d602d0838c3896406d70d59a8b4654a6b1c2e1cd7e"
+      },
+      "state": "ready",
+      "target_digest": "bbc0a47b1fd63192e4ca97faba55030d5279cc79afa0e47fd048ba8be6d1a71a"
     }
   }
 }
